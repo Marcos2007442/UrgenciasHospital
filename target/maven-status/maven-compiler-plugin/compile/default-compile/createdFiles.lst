@@ -1,0 +1,9 @@
+ec\edu\espoch\urgenciashospital\clases\Factura.class
+ec\edu\espoch\urgenciashospital\clases\Procedimiento.class
+ec\edu\espoch\urgenciashospital\clases\Atencion.class
+ec\edu\espoch\urgenciashospital\enumeraciones\EstadoAtencion.class
+ec\edu\espoch\urgenciashospital\enumeraciones\TipoProcedimiento.class
+ec\edu\espoch\urgenciashospital\enumeraciones\TipoPrioridad.class
+ec\edu\espoch\urgenciashospital\clases\Paciente.class
+ec\edu\espoch\urgenciashospital\enumeraciones\MetodoPago.class
+ec\edu\espoch\urgenciashospital\UrgenciasHospital.class
